@@ -1,0 +1,25 @@
+Name:
+input#name
+Email:
+input#email
+Gender:
+input[type="radio"]#gender
+Mobile:
+input#mobile
+DOB:
+input#dob
+Subjects:
+input#subjects
+Hobbies:
+input[type="checkbox"]#hobbies
+Picture:
+input[type="file"]#picture
+Current Address:
+textarea[placeholder="Currend Address"]
+State:
+select#state
+city:
+select#city
+Login:
+//button[text()='Login']
+
