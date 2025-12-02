@@ -1,0 +1,8 @@
+By Text:
+//button[text()='Alert']
+//button[text()='Click Me']
+By Attribute:
+//button[@onclick='myDesk()']
+//button[@onclick='myPromp()']
+By using Class:
+//button[@class='btn btn-primary']
